@@ -16,7 +16,7 @@
 
 I work with data end to end: getting it out of the systems where it lives, cleaning it, automating the processes around it and turning it into something people can decide with.
 
-I've done this in **banking** (Iccrea Banca), **energy** (Q8 / Kuwait Petroleum Italia) and **luxury** (Fendi / LVMH): ERP data out of SAP, automated reporting and compliance pipelines, BI dashboards and process automation. Today I'm at **Google**, managing AI projects. I also teach dashboard design with Looker Studio, statistics and data science.
+I've done this in **banking** (Iccrea Banca), **energy** (Q8 / Kuwait Petroleum Italia) and **luxury** (Fendi / LVMH): ERP data out of SAP, automated reporting and compliance pipelines, BI dashboards and process automation. Today I'm at **Google**. I also teach dashboard design with Looker Studio, statistics and data science.
 
 My background is quantitative, so some of my projects start from market data. The toolkit is the same for any dataset.
 
