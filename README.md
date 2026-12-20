@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Edoardo Terra: data analytics, automation and AI" width="100%">
+  <img src="assets/banner.svg?v=2" alt="Edoardo Terra: data analytics, automation and AI" width="100%">
 </p>
 
 <h3 align="center">I turn raw data and manual processes into pipelines, dashboards and models that run on their own.</h3>
